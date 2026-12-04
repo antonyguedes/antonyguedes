@@ -23,7 +23,7 @@
 <line x1="20" y1="50" x2="475" y2="50" stroke="#c8d7c6" stroke-opacity="0.3"/>
 <text x="473" y="36" text-anchor="end" class="m" fill="#a1e0f9">// by repo size</text>
 <rect x="25" y="64" width="445" height="9" fill="#071b2a" stroke="#c8d7c6" stroke-opacity="0.35" stroke-width="0.8"/>
-<rect x="25" y="64" width="0" height="9" fill="url(#bar0)" filter="url(#g)"><animate attributeName="width" from="0" to="115.25" dur="0.5s" begin="0.2s" fill="freeze"/></rect><rect x="140.25" y="64" width="0" height="9" fill="url(#bar1)" filter="url(#g)"><animate attributeName="width" from="0" to="93.42" dur="0.5s" begin="0.45s" fill="freeze"/></rect><rect x="233.67" y="64" width="0" height="9" fill="url(#bar2)" filter="url(#g)"><animate attributeName="width" from="0" to="78.54" dur="0.5s" begin="0.7s" fill="freeze"/></rect><rect x="312.21" y="64" width="0" height="9" fill="url(#bar3)" filter="url(#g)"><animate attributeName="width" from="0" to="77.35" dur="0.5s" begin="0.95s" fill="freeze"/></rect><rect x="389.56" y="64" width="0" height="9" fill="url(#bar4)" filter="url(#g)"><animate attributeName="width" from="0" to="60.44" dur="0.5s" begin="1.2s" fill="freeze"/></rect><rect x="450" y="64" width="0" height="9" fill="url(#bar5)" filter="url(#g)"><animate attributeName="width" from="0" to="19.99" dur="0.5s" begin="1.45s" fill="freeze"/></rect>
+<rect x="25" y="64" width="0" height="9" fill="url(#bar0)" filter="url(#g)"><animate attributeName="width" from="0" to="115.23" dur="0.5s" begin="0.2s" fill="freeze"/></rect><rect x="140.23" y="64" width="0" height="9" fill="url(#bar1)" filter="url(#g)"><animate attributeName="width" from="0" to="93.41" dur="0.5s" begin="0.45s" fill="freeze"/></rect><rect x="233.64" y="64" width="0" height="9" fill="url(#bar2)" filter="url(#g)"><animate attributeName="width" from="0" to="78.61" dur="0.5s" begin="0.7s" fill="freeze"/></rect><rect x="312.25" y="64" width="0" height="9" fill="url(#bar3)" filter="url(#g)"><animate attributeName="width" from="0" to="77.34" dur="0.5s" begin="0.95s" fill="freeze"/></rect><rect x="389.59" y="64" width="0" height="9" fill="url(#bar4)" filter="url(#g)"><animate attributeName="width" from="0" to="60.43" dur="0.5s" begin="1.2s" fill="freeze"/></rect><rect x="450.02" y="64" width="0" height="9" fill="url(#bar5)" filter="url(#g)"><animate attributeName="width" from="0" to="19.99" dur="0.5s" begin="1.45s" fill="freeze"/></rect>
 <g class="in" style="animation-delay:0.3s">
   <circle cx="30" cy="96" r="4.5" fill="url(#sp0)" filter="url(#g)"/>
   <text x="44" y="100" class="m" fill="#e3eefa">Go</text>
@@ -42,7 +42,7 @@
   <circle cx="30" cy="148" r="4.5" fill="url(#sp2)" filter="url(#g)"/>
   <text x="44" y="152" class="m" fill="#e3eefa">Astro</text>
   <rect x="140" y="143" width="255" height="7" rx="1.5" fill="#071b2a" stroke="#c8d7c6" stroke-opacity="0.35" stroke-width="0.8"/>
-  <rect x="140" y="143" width="0" height="7" rx="1.5" fill="url(#bar2)" filter="url(#g)"><animate attributeName="width" from="0" to="173.79" dur="1.3s" begin="0.74s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" keyTimes="0;1"/></rect>
+  <rect x="140" y="143" width="0" height="7" rx="1.5" fill="url(#bar2)" filter="url(#g)"><animate attributeName="width" from="0" to="173.98" dur="1.3s" begin="0.74s" fill="freeze" calcMode="spline" keySplines="0.3 0 0.2 1" keyTimes="0;1"/></rect>
   <text x="470" y="152" text-anchor="end" class="v" font-size="12" fill="#48a0bc">17.7%</text>
 </g>
 <g class="in" style="animation-delay:0.66s">
